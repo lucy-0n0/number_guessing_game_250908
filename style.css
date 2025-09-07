@@ -1,0 +1,105 @@
+body {
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+.container {
+  border: 10px solid white;
+  border-radius: 20px;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.7);
+}
+
+.border-line {
+  padding-bottom: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.title {
+  font-size: 1vw;
+  font-weight: bold;
+  color: rgb(157, 157, 157);
+}
+
+.main-title {
+  font-size: 2.5vw;
+  margin-top: 30px;
+  font-weight: bold;
+}
+
+.sub-title {
+  font-size: 1.5vw;
+  font-weight: bold;
+}
+
+.result-text {
+  font-size: 1vw;
+  font-weight: bold;
+  margin-top: 20px;
+  color: rgb(102, 102, 102);
+}
+
+.main-img {
+  width: 15vw;
+}
+
+.red-text {
+  color: rgb(222, 2, 2);
+}
+
+.button-style {
+  height: 50px;
+  width: 200px;
+  font-size: 1.2rem;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+.form-control {
+  height: 50px;
+  font-size: 1rem;
+  margin-top: 15px;
+  text-align: center;
+  max-width: 500px;
+}
+
+@media screen and (max-width: 48rem) {
+  .main-title {
+    font-size: 10vw;
+  }
+  .title {
+    font-size: 4vw;
+  }
+  .sub-title {
+    font-size: 7vw;
+  }
+  .result-text {
+    font-size: 6vw;
+  }
+  .main-img {
+    width: 40vw;
+  }
+  .form-control {
+    font-size: 4vw;
+    max-width: 500px;
+    height: 40px;
+    margin-top: 10px;
+    margin-right: 0px;
+    text-align: center;
+  }
+
+  .button-style {
+    height: 40px;
+    width: 120px;
+    margin-top: 0px;
+    border-radius: 10px;
+    font-size: 6vw;
+    font-weight: bold;
+  }
+}

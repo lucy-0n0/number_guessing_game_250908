@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=East+Sea+Dokdo&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="title">number guessig game</h1>
+        <h1 class="main-title">UP & DOWN</h1>
+        <h1 class="sub-title"><span class="red-text">die or survive</span> </h1>
+        <div id="result-area">
+            <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3ZWg4ZWV6cWd5dGlwNXZocDB2ZjQ2ZDBjOTh3MjBqbXA1eXpncWh5diZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/2xpAaitgdf2QjDKNGf/giphy.gif" class="main-img">
+            <h2 class="result-text">이제 시작해 볼까요?</h2>
+        </div>
+        <h2 id="chance-area">남은 기회:</h2>
+        <div class="row d-flex justify-content-center">
+    <div class="col-md-6">
+        <input type="number" id="user-input" class="form-control mb-3 p-0" placeholder="1부터 100사이 숫자를 입력해 주세요!" aria-label="Enter a number between 1 and 100" />
+    </div>
+    <div class="col-md-3">
+        <button class="btn btn-success mb-2 button-style" id="play-button" aria-label="Guess">Go!!</button>
+    </div>
+</div>
+<button class="btn btn-warning mt-* button-style button-reset" aria-label="Reset game">Reset!</button>
+    <script src="main.js"></script>
+</body>
+
+</html>
